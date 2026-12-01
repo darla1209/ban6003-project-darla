@@ -1,0 +1,34 @@
+column_name,data_type,description,source_table_or_file,transformation_or_derivation,notes_or_limitations
+movieId,int64,Unique movie identifier from the MovieLens dataset.,Merged movie ABT,Carried from source data or created during ABT preparation; see notebook preparation and join steps.,Used as a movie identifier.
+tmdbId,int64,Movie identifier from The Movie Database (TMDB).,Merged movie ABT,Carried from source data or created during ABT preparation; see notebook preparation and join steps.,
+imdb_id,str,Movie identifier from IMDb.,Merged movie ABT,Carried from source data or created during ABT preparation; see notebook preparation and join steps.,
+title,str,Movie title used in the merged dataset.,Merged movie ABT,Carried from source data or created during ABT preparation; see notebook preparation and join steps.,
+original_title,str,Original title of the movie.,Merged movie ABT,Carried from source data or created during ABT preparation; see notebook preparation and join steps.,
+original_language,str,Original language of the movie.,Merged movie ABT,Carried from source data or created during ABT preparation; see notebook preparation and join steps.,
+release_date,str,Date the movie was released.,Merged movie ABT,Carried from source data or created during ABT preparation; see notebook preparation and join steps.,
+runtime,float64,Length of the movie in minutes.,Merged movie ABT,Carried from source data or created during ABT preparation; see notebook preparation and join steps.,
+budget,int64,Reported production budget.,Merged movie ABT,Carried from source data or created during ABT preparation; see notebook preparation and join steps.,Some movies may have zero or incomplete budget information.
+revenue,float64,Reported movie revenue.,Merged movie ABT,Carried from source data or created during ABT preparation; see notebook preparation and join steps.,Some movies may have zero or incomplete revenue information.
+popularity,float64,TMDB popularity measurement.,Merged movie ABT,Carried from source data or created during ABT preparation; see notebook preparation and join steps.,
+vote_average,float64,Average rating reported by TMDB.,Merged movie ABT,Carried from source data or created during ABT preparation; see notebook preparation and join steps.,
+vote_count,float64,Number of ratings or votes reported by TMDB.,Merged movie ABT,Carried from source data or created during ABT preparation; see notebook preparation and join steps.,
+genres,str,Movie genres associated with the movie.,Merged movie ABT,Carried from source data or created during ABT preparation; see notebook preparation and join steps.,
+production_companies,str,Companies involved in producing the movie.,Merged movie ABT,Carried from source data or created during ABT preparation; see notebook preparation and join steps.,
+production_countries,str,Countries associated with movie production.,Merged movie ABT,Carried from source data or created during ABT preparation; see notebook preparation and join steps.,
+adult,bool,Indicates whether the movie is classified as adult content.,Merged movie ABT,Carried from source data or created during ABT preparation; see notebook preparation and join steps.,
+status,str,Reported production or release status of the movie.,Merged movie ABT,Carried from source data or created during ABT preparation; see notebook preparation and join steps.,
+genres_list,str,Genre information organized into a list.,Merged movie ABT,Carried from source data or created during ABT preparation; see notebook preparation and join steps.,Derived from genre information.
+primary_genre,str,Main genre assigned to the movie.,Merged movie ABT,Carried from source data or created during ABT preparation; see notebook preparation and join steps.,Represents one main genre.
+release_year,int64,Year extracted from the movie release date.,Merged movie ABT,Carried from source data or created during ABT preparation; see notebook preparation and join steps.,Derived from release_date.
+imdbId,int64,IMDb identifier from the original movie dataset.,Merged movie ABT,Carried from source data or created during ABT preparation; see notebook preparation and join steps.,
+user_rating_mean,float64,Average user rating calculated from available ratings.,Merged movie ABT,Carried from source data or created during ABT preparation; see notebook preparation and join steps.,Based on available user ratings.
+user_rating_count,float64,Number of user ratings available for the movie.,Merged movie ABT,Carried from source data or created during ABT preparation; see notebook preparation and join steps.,Used to determine target eligibility.
+user_rating_std,float64,Standard deviation of user ratings.,Merged movie ABT,Carried from source data or created during ABT preparation; see notebook preparation and join steps.,
+distinct_user_count,float64,Number of distinct users who rated the movie.,Merged movie ABT,Carried from source data or created during ABT preparation; see notebook preparation and join steps.,
+first_rating_date,str,Date of the first recorded user rating.,Merged movie ABT,Carried from source data or created during ABT preparation; see notebook preparation and join steps.,Reflects observed rating history.
+last_rating_date,str,Date of the most recent recorded user rating.,Merged movie ABT,Carried from source data or created during ABT preparation; see notebook preparation and join steps.,Reflects observed rating history.
+director,str,Director associated with the movie.,Merged movie ABT,Carried from source data or created during ABT preparation; see notebook preparation and join steps.,May contain missing information.
+top_cast,str,Main cast members associated with the movie.,Merged movie ABT,Carried from source data or created during ABT preparation; see notebook preparation and join steps.,May contain incomplete cast information.
+keywords_list,str,Keywords describing movie topics or content.,Merged movie ABT,Carried from source data or created during ABT preparation; see notebook preparation and join steps.,May contain missing or incomplete keywords.
+rating_target_eligible,bool,Indicates whether the movie meets the minimum rating-count requirement.,Merged movie ABT,Carried from source data or created during ABT preparation; see notebook preparation and join steps.,Eligibility requires at least 20 ratings.
+high_user_rating,float64,Binary target indicating whether the movie meets the project's high-rating threshold.,Merged movie ABT,Carried from source data or created during ABT preparation; see notebook preparation and join steps.,Target is undefined for ineligible movies. Verify the exact rating threshold against the notebook.
